@@ -15,3 +15,19 @@ code/matrix_multiplication/data/matrix_input/*.txt
 *.out
 *.run.xml
 *.toc
+
+# algorithms
+code/implementation/algorithms/brute-force
+code/implementation/algorithms/dynamic-programming
+code/implementation/algorithms/greedy1
+code/implementation/algorithms/greedy2
+code/implementation/general
+
+# inputs
+code/implementation/data/inputs/*
+
+# outputs
+code/implementation/data/outputs/*
+
+# measurements
+code/implementation/data/measurements/*
