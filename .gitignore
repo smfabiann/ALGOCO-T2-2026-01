@@ -31,3 +31,6 @@ code/implementation/data/outputs/*
 
 # measurements
 code/implementation/data/measurements/*
+
+# python venv
+.venv/*
