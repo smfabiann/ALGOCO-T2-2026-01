@@ -1,3 +1,5 @@
+Fabian San Martin
+Rol: 202304650-7
 # Documentación
 
 Advertencia: gran parte del código de esta entrega es codigo reutilizado de mi tarea anterior del semestre pasado en este repositorio: https://github.com/INF221-20252/INF221-2025-2-TAREA-2-smfabiann
