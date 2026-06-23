@@ -25,11 +25,11 @@ A continuación se presentan los resultados obtenidos para el tiempo de ejecuci�
 
 En la \textbf{Figura 1} podemos observar el comportamiento de los cuatro algoritmos implementados: Fuerza Bruta, Programación Dinámica, y dos enfoques Greedy.
 
-Primero, podemos observar que \textbf{Fuerza Bruta} solo tien que ser ejecutado para tamaños de entrada muy pequeños ($n \le 8$) debido a su gran coste computacional. Al tener una complejidad exponencial de $O(Q^n)$ (donde $Q$ es el máximo de capítulos por anime), su tiempo de ejecución se vuelve impráctico para entradas grandes, por como se puede observar en el gráfico anterior por la falta de los datos para fuerza bruta.
+Primero, podemos observar que \textbf{Fuerza Bruta} fue solo ejecutado para tamaños de entrada muy pequeños ($n \le 8$) debido a su gran coste computacional. Al tener una complejidad exponencial $O(Q^n)$ (donde $Q$ es el máximo de capítulos por anime), su tiempo de ejecución se vuelve impráctico para entradas grandes, por como se puede observar en el gráfico.
 
-Por otro lado, \textbf{Programación Dinámica} muestra un crecimiento claro en su tiempo de ejecución a medida que aumenta el tamaño de la entrada. Es más eficiente que la Fuerza Bruta y logra resolver casos hasta $n = 250$ en tiempos de hasta 40 segundos, y su complejidad algorítmica de $O(n \cdot Q \cdot M \cdot E)$ crece considerablemente al compararlos con los algoritmos Greedy.
+Por otro lado, \textbf{Programación Dinámica} muestra un crecimientoen su tiempo de ejecución a medida que aumenta el tamaño de la entrada. Es más eficiente que la Fuerza Bruta y logra resolver casos hasta $n = 250$ en tiempos de hasta 40 segundos, y su complejidad de $O(n \cdot Q \cdot M \cdot E)$ crece considerablemente si lo comparamos con el enfoque Greedy.
 
-Los algoritmos \textbf{Greedy 1} y \textbf{Greedy 2} son los más rápidos, resolviendo cualquier instancia probada de hasta $n = 250$ en menos de $2$ ms. Su menor complejidad ($O(P \log P)$ para Greedy 1 y $O(n \cdot P)$ para Greedy 2, siendo $P$ el total de capítulos) les permite mantener su tiempos de ejecución lineal, superando a Programación Dinámica en terminos de velocidad, pero a costa de su correctitud.
+Los algoritmos \textbf{Greedy 1} y \textbf{Greedy 2} se observan que son los más rápidos, resolviendo cualquier instancia probada de hasta $n = 250$ en en tiempos extremadamente bajos. Su complejidad esta dada por ($O(P \log P)$ para Greedy 1 y $O(n \cdot P)$ para Greedy 2, siendo $P$ el total de capítulos), estp les permite mantener su tiempos de ejecución lineal pero a costa de su correctitud.
 
 \subsection*{Análisis de Memoria}
 
@@ -44,13 +44,13 @@ En esta sección se analiza la memoria máxima consumida (en KB) para cada insta
 
 En la \textbf{Figura 2} se aprecia una diferencia sustancial en cómo los algoritmos administran la memoria.
 
-\textbf{Programación Dinámica} requiere una matriz de tamaño $O(M \cdot E)$ para guardar los resultados, lo que provoca que su consumo de memoria aumente significativamente al aumentar el tamaño del problema. Para $n = 250$, la memoria utilizada llega a sobrepasar los $600,000$ KB (aprox. 600 MB). Este comportamiento es totalmente esperado debido a la necesidad de almacenar información para cada subestado posible.
+\textbf{Programación Dinámica} requiere una matriz de tamaño $O(M \cdot E)$ para guardar los resultados, lo que provoca que su consumo de memoria aumente significativamente a medida que la entrada crece. Para $n = 250$, la memoria utilizada llega a sobrepasar los $600,000$ KB (aprox. 600 MB). Esto es esperado debido a la necesidad de almacenar información para cada subestado posible.
 
-En contraste, los enfoques de \textbf{Fuerza Bruta}, \textbf{Greedy 1} y \textbf{Greedy 2} mantienen un uso de memoria constante bajo (alrededor de 3 a 4 MB), cual corresponde al costo base de ejecución del programa y sus respectivos enfoques, ya que sus complejidades espaciales son mucho menores ($O(n)$ para Fuerza Bruta y Greedy 2, y $O(P)$ para Greedy 1). Los algoritmos Greedy construyen la solución sin necesidad de guardar subsoluciones, a diferencia de programación dinámica, siendo más eficientes en terminos de uso de memoria.
+En contraste, los enfoques de \textbf{Fuerza Bruta}, \textbf{Greedy 1} y \textbf{Greedy 2} mantienen un uso de memoria constante bajo, cual corresponde al costo base de ejecución del programa y sus respectivos enfoques, ya que sus complejidades espaciales son mucho menores ($O(n)$ para Fuerza Bruta y Greedy 2, y $O(P)$ para Greedy 1). Los algoritmos Greedy construyen la solución sin necesidad de guardar subsoluciones, a diferencia de programación dinámica, siendo más eficientes en terminos de uso de memoria.
 
 \subsection*{Análisis de Satisfacción}
 
-Finalmente, dado que estamos ante un problema de optimización, los recursos de tiempo y memoria deben contrastarse con la calidad de la solución encontrada. La Satisfacción siendo el resultado final del algoritmo.
+Finalmente, se hará una comparacion de los resultados. La Satisfacción, entendiendose por este como el resultado final algoritmo.
 
 \begin{figure}[H]
     \centering

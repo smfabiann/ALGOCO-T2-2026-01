@@ -1,14 +1,14 @@
 # Fdb version 4
-["biber report"] 1782162583.41976 "report.bcf" "report.bbl" "report" 1782169080.80943 0
-  "report.bcf" 1782169080.72125 107701 8e11a3564a9755c862f81f9053911864 "pdflatex"
+["biber report"] 1782162583.41976 "report.bcf" "report.bbl" "report" 1782174599.67843 0
+  "report.bcf" 1782174599.58887 107701 8e11a3564a9755c862f81f9053911864 "pdflatex"
   (generated)
   "report.bbl"
   "report.blg"
   (rewritten before read)
-["pdflatex"] 1782169079.44328 "/home/fabi/repos/usm/ALGOCO-T2-2026-01/report/report.tex" "report.pdf" "report" 1782169080.80966 0
-  "../code/implementation/data/plots/memory_vs_n.png" 1782167589.61126 77629 a14053d4285b077d2724d73a44cf14f1 ""
-  "../code/implementation/data/plots/satisfaction_vs_n.png" 1782167589.74213 100344 135c3b55074124ded46a73a2c19353f4 ""
-  "../code/implementation/data/plots/time_vs_n.png" 1782167589.41088 93461 4fa4b67f6bc16118cee0597c4210ca6f ""
+["pdflatex"] 1782174598.33701 "/home/fabi/repos/usm/ALGOCO-T2-2026-01/report/report.tex" "report.pdf" "report" 1782174599.67874 0
+  "../code/implementation/data/plots/memory_vs_n.png" 1782173115.49378 79237 fa6990b308b8c88ea78fa1da25ea4ca5 ""
+  "../code/implementation/data/plots/satisfaction_vs_n.png" 1782173115.59631 100344 135c3b55074124ded46a73a2c19353f4 ""
+  "../code/implementation/data/plots/time_vs_n.png" 1782173115.33604 95530 c0f2924b65e1a1ca3b637a748f66fda2 ""
   "/etc/texmf/web2c/texmf.cnf" 1782161997.83848 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/fabi/repos/usm/ALGOCO-T2-2026-01/report/report.tex" 1782155272.40005 986 715f5e89b3bf258b9f678b0631223fa6 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -311,14 +311,14 @@
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1782162036 8212788 a095f2bf2eac7eed47b552fd1004076a ""
   "author.tex" 1782161130.05849 502 fe39b118a88e70a8e2c832d5661d7c1e ""
   "preamble.tex" 1782155272.35961 2163 4b0cc777241a9fa0f82b663d831cc656 ""
-  "report.aux" 1782169080.70922 2050 4203b11af95ef6def7153afb4886e40b "pdflatex"
+  "report.aux" 1782174599.57712 2050 4203b11af95ef6def7153afb4886e40b "pdflatex"
   "report.bbl" 1782162583.90839 466 ee04f40f768daeed26442158e95aba61 "biber report"
-  "report.out" 1782169080.72125 406 9f014d8548a379b0748383f91ce3555e "pdflatex"
-  "report.run.xml" 1782169080.72125 2319 85416a11bf768be6a1e5b1dccfd5e02c "pdflatex"
+  "report.out" 1782174599.58887 406 9f014d8548a379b0748383f91ce3555e "pdflatex"
+  "report.run.xml" 1782174599.58887 2319 85416a11bf768be6a1e5b1dccfd5e02c "pdflatex"
   "report.tex" 1782155272.40005 986 715f5e89b3bf258b9f678b0631223fa6 ""
-  "sections/conclusions.tex" 1782169079.24401 717 c28f0d0d8315debaa201ca7e57ae3e9f ""
+  "sections/conclusions.tex" 1782169093.19129 717 c28f0d0d8315debaa201ca7e57ae3e9f ""
   "sections/experiment_intro.tex" 1782162582.05293 1155 1cceb61b92850857d03926b430961e19 ""
-  "sections/experiment_results.tex" 1782168874.2373 5419 507c94211a10edfa95ddf0b181bae0e5 ""
+  "sections/experiment_results.tex" 1782174598.15174 5174 724e28fa8d9aa74bc0fd353a5be52bf1 ""
   (generated)
   "report.aux"
   "report.bcf"
